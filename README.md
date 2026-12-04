@@ -26,7 +26,7 @@ python3 main.py
 
 ## Files
 
-- `news-image.png` — the original infographic (1344 × 1792 px)
+- `news-image.png` — the original infographic (768 × 1024 px)
 - `main.py` — story list, sources, and image verification script
 - `LICENSE` — MIT License
 
