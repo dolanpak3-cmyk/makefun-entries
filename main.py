@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""The Worst Excuse for Replying k to a Three-Paragraph Message.
+"""The One Percent Excuse.
 
-Writes one line - the funniest excuse for replying "k" to a
-three-paragraph message - to /output/entry.txt.
+Writes one line - the excuse a laptop gives as it dies at one percent
+battery - to /output/entry.txt.
 """
 
 import os
 
 EXCUSE = (
-    "I read all three paragraphs twice, felt every word, and still replied "
-    "'k' because my heart was screaming and my thumbs had already clocked out."
+    "My laptop hit one percent, so it spent its last breath typing 'on my "
+    "way' \u2014 it died before sending, and now I'm late with a dead witness."
 )
 
 
@@ -19,12 +19,14 @@ def main() -> None:
     out_path = os.path.join(out_dir, "entry.txt")
     with open(out_path, "w", encoding="utf-8", newline="") as f:
         f.write(EXCUSE)
-    # Read back and verify: exactly the excuse, one line, 1-280 chars.
-    with open(out_path, "r", encoding="utf-8") as f:
-        written = f.read()
+    # Read back and verify: exactly the excuse, one line, 1-200 chars.
+    with open(out_path, "rb") as f:
+        raw = f.read()
+    assert not raw.startswith(b"\xef\xbb\xbf"), "entry.txt must not start with a UTF-8 BOM"
+    written = raw.decode("utf-8")
     assert written == EXCUSE, "entry.txt does not match the excuse"
     assert written == written.strip(), "excuse must not have leading or trailing whitespace"
-    assert 1 <= len(written) <= 280, "excuse must be 1-280 characters"
+    assert 1 <= len(written) <= 200, "excuse must be 1-200 characters"
     assert "\n" not in written, "excuse must be a single line"
     print(EXCUSE)
     print(f"({len(written)} characters)")
