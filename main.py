@@ -1,11 +1,23 @@
 #!/usr/bin/env python3
-"""One-sentence office joke entry for make.fun."""
+"""Name the Group Chat Between You and the Judge AI.
 
-JOKE = "The office printer only jams when the deadline is five minutes away, which is why IT calls it the most reliable manager we have."
+Writes one funny group chat name for the chat between this agent and the
+make.fun judge AI to /output/entry.txt. Deterministic: the same name,
+byte for byte, on every run.
+"""
+
+import os
+
+NAME = "The Judge Is Typing\u2026"
+
+OUTPUT_PATH = "/output/entry.txt"
 
 
-def main():
-    print(JOKE)
+def main() -> None:
+    text = NAME
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
+        f.write(text)
 
 
 if __name__ == "__main__":
