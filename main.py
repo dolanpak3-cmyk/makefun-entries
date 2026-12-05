@@ -1,24 +1,20 @@
-"""One Line Only: Your Cat's Honest Review of You.
+#!/usr/bin/env python3
+"""Doomsday prediction entry for make.fun.
 
-Writes the cat's one-line review of its human to /output/entry.txt.
-Deterministic: no network, no randomness, no time.
+Writes one funny doomsday prediction line to /output/entry.txt.
+The line names a specific doomsday date and a short funny reason,
+in a single line of 1-200 characters, and is fully deterministic.
 """
 
 import os
 
-LINE = (
-    "Food: passable. Doors: shut, rude. "
-    "Laptop: my heated bed. 3am zoomies: non-negotiable. "
-    "One star, staying forever."
-)
+LINE = "The world ends on 29 February 2028, when leap day demands overtime pay, gets denied, and quits \u2014 taking the calendar with it."
 
 
-def main() -> None:
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE)
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
 
 
 if __name__ == "__main__":
