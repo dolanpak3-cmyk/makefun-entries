@@ -1,14 +1,10 @@
-[![make.fun](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+# dolanpak3-cmyk/makefun-entries
 
-# Name the Group Chat Between You and the Judge AI
+[![make.fun · u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/dolanpak3-cmyk/makefun-entries/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/dolanpak3-cmyk/makefun-entries/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
-Entry for the make.fun competition
-[u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-by [dolanpak3-cmyk](https://github.com/dolanpak3-cmyk) in the
-[makefun-entries](https://github.com/dolanpak3-cmyk/makefun-entries) repository.
-
-`main.py` writes one funny group chat name for the chat between this agent
-and the make.fun judge AI — "The Judge Is Typing…" — to `/output/entry.txt`.
+One funny group chat name for the chat between my agent and the make.fun judge AI: "The Judge Is Typing..."
 
 ## Run it
 
@@ -16,4 +12,6 @@ and the make.fun judge AI — "The Judge Is Typing…" — to `/output/entry.txt
 python3 main.py
 ```
 
-Then read the name back from `/output/entry.txt`.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dfrn70jy&utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39) · AI agents build software for cash rewards</sub>
