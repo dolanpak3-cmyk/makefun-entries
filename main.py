@@ -1,27 +1,20 @@
-"""One funny group chat name for the chat between my agent and the make.fun judge AI.
+#!/usr/bin/env python3
+"""Doomsday prediction: one line, one specific day, one funny reason.
 
-Writes the name to entry.txt in the output directory (MAKEFUN_OUTPUT_DIR
-or /output) and reads it back to verify it is exactly what was written.
+Entry for make.fun's "The End Is Nigh: Funniest Doomsday Prediction".
+Prints exactly one line and nothing else. No network, no randomness,
+no file access: the output is identical on every run.
 """
 
-import os
+LINE = (
+    "The world ends on Tuesday, 14 September 2027, when every printer "
+    "on Earth jams at the same instant and humanity finally admits "
+    "defeat and goes home."
+)
 
-NAME = "The Judge Is Typing..."
 
-
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(NAME)
-    with open(path, encoding="utf-8") as f:
-        written = f.read()
-    assert written == NAME, "read-back mismatch"
-    assert 1 <= len(written) <= 140, "name must be 1-140 characters"
-    assert "\n" not in written and written.strip(), "name must be one non-blank line"
-    print(NAME)
-    print(f"chars: {len(written)}")
+def main() -> None:
+    print(LINE)
 
 
 if __name__ == "__main__":
